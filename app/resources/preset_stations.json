@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "stations": [
+    {"name": "SomaFM — Groove Salad", "url": "https://ice1.somafm.com/groovesalad-128-mp3", "genre": "Ambient", "country": "USA", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "Radio Paradise (Main)", "url": "https://stream.radioparadise.com/aac-128", "genre": "Eclectic", "country": "USA", "bitrate": 128, "codec": "AAC", "source": "preset"},
+    {"name": "Radio Paradise (Rock)", "url": "https://stream.radioparadise.com/rock-128", "genre": "Rock", "country": "USA", "bitrate": 128, "codec": "AAC", "source": "preset"},
+    {"name": "Наше Радио", "url": "https://nashe1.hostingradio.ru/nashe-128.mp3", "genre": "Rock", "country": "Russia", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "Rock FM", "url": "https://nashe1.hostingradio.ru/rock-128.mp3", "genre": "Rock", "country": "Russia", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "Ультра", "url": "https://nashe1.hostingradio.ru/ultra-128.mp3", "genre": "Alternative", "country": "Russia", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "Радио Maximum", "url": "https://maximum.hostingradio.ru/maximum128.mp3", "genre": "Rock/Pop", "country": "Russia", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "DFM", "url": "https://dfm.hostingradio.ru/dfm96.aacp", "genre": "Dance", "country": "Russia", "bitrate": 96, "codec": "AAC", "source": "preset"},
+    {"name": "Европа Плюс", "url": "https://ep128.hostingradio.ru:8030/ep128", "genre": "Pop", "country": "Russia", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "Радио Шансон", "url": "https://chanson.hostingradio.ru:8041/chanson128.mp3", "genre": "Chanson", "country": "Russia", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "Радио Record (Main)", "url": "https://radiorecord.hostingradio.ru/rr_main96.aacp", "genre": "Dance", "country": "Russia", "bitrate": 96, "codec": "AAC", "source": "preset"},
+    {"name": "Record Deep", "url": "https://radiorecord.hostingradio.ru/deep96.aacp", "genre": "Deep House", "country": "Russia", "bitrate": 96, "codec": "AAC", "source": "preset"},
+    {"name": "Record Trancemission", "url": "https://radiorecord.hostingradio.ru/tm96.aacp", "genre": "Trance", "country": "Russia", "bitrate": 96, "codec": "AAC", "source": "preset"},
+    {"name": "Record Russian Mix", "url": "https://radiorecord.hostingradio.ru/rus96.aacp", "genre": "Russian Pop", "country": "Russia", "bitrate": 96, "codec": "AAC", "source": "preset"},
+    {"name": "SomaFM — Drone Zone", "url": "https://ice1.somafm.com/dronezone-128-mp3", "genre": "Ambient", "country": "USA", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "SomaFM — Lush", "url": "https://ice1.somafm.com/lush-128-mp3", "genre": "Vocal/Lounge", "country": "USA", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "SomaFM — DEF CON Radio", "url": "https://ice1.somafm.com/defcon-128-mp3", "genre": "Electronic", "country": "USA", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "SomaFM — Beat Blender", "url": "https://ice1.somafm.com/beatblender-128-mp3", "genre": "Downtempo", "country": "USA", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "BBC Radio 1", "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_radio_one", "genre": "Pop", "country": "UK", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "BBC World Service", "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service", "genre": "News", "country": "UK", "bitrate": 96, "codec": "AAC", "source": "preset"},
+    {"name": "Classic FM", "url": "http://media-ssl.musicradio.com/ClassicFMMP3", "genre": "Classical", "country": "UK", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "Deutschlandfunk", "url": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3", "genre": "News/Talk", "country": "Germany", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "FIP (Radio France)", "url": "https://icecast.radiofrance.fr/fip-midfi.mp3", "genre": "Eclectic", "country": "France", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "France Inter", "url": "https://icecast.radiofrance.fr/franceinter-midfi.mp3", "genre": "Talk", "country": "France", "bitrate": 128, "codec": "MP3", "source": "preset"},
+    {"name": "Chillout Lounge Radio", "url": "https://streams.fluxfm.de/Chillhop/mp3-128/streams.fluxfm.de/", "genre": "Chillhop", "country": "Germany", "bitrate": 128, "codec": "MP3", "source": "preset"}
+  ]
+}
